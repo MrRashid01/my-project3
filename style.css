@@ -1,0 +1,99 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  margin: 0;
+}
+
+.dark-mode-toggle {
+  font-size: 14px;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+}
+
+aside {
+  width: 200px;
+  background-color: #f0f0f0;
+  padding: 20px 20px 0px 50px;
+}
+
+aside li {
+  margin: 10px 0;
+}
+
+aside a {
+  color: #5a2a83;
+}
+
+.content {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.content h2 {
+  color: #5a2a83;
+  margin-bottom: 10px;
+}
+
+footer {
+  background-color: #4CAF50;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+body.dark {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+body.dark header,
+body.dark footer {
+  background-color: #222;
+  color: #fff;
+}
+
+body.dark aside {
+  background-color: #1e1e1e;
+}
+
+body.dark .content h2,
+body.dark .content p,
+body.dark aside a {
+  color: #e0e0e0;
+}
